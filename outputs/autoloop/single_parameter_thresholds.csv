@@ -1,0 +1,8 @@
+parameter,meaning,baseline,runaway_from,multiple_of_baseline
+theta1,lender tightening per unit of loss surprise,0.5,1.435089111328125,2.87017822265625
+omega,elasticity of default to the price gap,0.0,11.846923828125,
+c_a,auction demand lost per unit of standards,0.5,7.647705078125,15.29541015625
+b_s,credit-quality gain per unit of standards,1.0,4.681396484375,4.681396484375
+g_s,origination cut per unit of standards,1.0,6.40869140625,6.40869140625
+repo_share,repossession share of auction units,0.1,,
+psi,repossession restraint when prices are weak,0.0,182.03125,

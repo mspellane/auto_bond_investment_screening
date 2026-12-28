@@ -1,0 +1,40 @@
+{
+ "name": "Santander Drive Auto Receivables Trust 2026-1",
+ "source": "Prospectus filed under Rule 424(b)(5) on 2026-02-20, SEC accession 0001193125-26-061442",
+ "cik": 2105961,
+ "cutoff_date": "2026-01-31",
+ "closing_date": "2026-02-25",
+ "first_payment_date": "2026-03-15",
+ "pool_balance_cutoff": 1936166715.66,
+ "classes": [
+  {"name": "A-1", "balance": 197100000, "coupon": 0.03909, "day_count": "actual/360", "final_payment": "2027-03"},
+  {"name": "A-2", "balance": 619800000, "coupon": 0.0404, "day_count": "30/360", "final_payment": "2029-03"},
+  {"name": "A-3", "balance": 420310000, "coupon": 0.0393, "day_count": "30/360", "final_payment": "2030-07"},
+  {"name": "B", "balance": 170380000, "coupon": 0.0407, "day_count": "30/360", "final_payment": "2032-04"},
+  {"name": "C", "balance": 178130000, "coupon": 0.0426, "day_count": "30/360", "final_payment": "2032-04"},
+  {"name": "D", "balance": 196520000, "coupon": 0.0475, "day_count": "30/360", "final_payment": "2032-04"},
+  {"name": "E", "balance": 111330000, "coupon": 0.0641, "day_count": "30/360", "final_payment": "2034-05"}
+ ],
+ "servicing_fee": 0.03,
+ "administration_fee": 0.0005,
+ "trustee_fees_annual": 16000.0,
+ "trustee_fee_cap_annual": 300000.0,
+ "target_oc_pct_of_current_pool": 0.0365,
+ "target_oc_pct_of_cutoff_pool": 0.02,
+ "reserve_pct_of_cutoff_pool": 0.01,
+ "cleanup_call_pct": 0.05,
+ "prospectus_assumptions": {
+  "note": "Assumptions behind the prospectus tables of note balances at various prepayment speeds; coupons there were set before pricing",
+  "coupons": {"A-1": 0.03898, "A-2": 0.0418, "A-3": 0.0418, "B": 0.0449, "C": 0.0468, "D": 0.0523, "E": 0.067},
+  "trustee_fees_monthly": 16666.67,
+  "pools": [
+   {"balance": 26217813.54, "rate": 0.06697, "original_term": 71, "remaining_term": 9},
+   {"balance": 58971932.67, "rate": 0.11009, "original_term": 72, "remaining_term": 20},
+   {"balance": 35777886.81, "rate": 0.11871, "original_term": 63, "remaining_term": 31},
+   {"balance": 15503525.05, "rate": 0.17407, "original_term": 51, "remaining_term": 46},
+   {"balance": 206824276.98, "rate": 0.19516, "original_term": 64, "remaining_term": 58},
+   {"balance": 1205019056.53, "rate": 0.18821, "original_term": 72, "remaining_term": 70},
+   {"balance": 387852224.08, "rate": 0.18284, "original_term": 75, "remaining_term": 74}
+  ]
+ }
+}

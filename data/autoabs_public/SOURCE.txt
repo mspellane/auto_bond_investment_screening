@@ -1,0 +1,106 @@
+Monthly servicer reports of four Santander Drive Auto Receivables Trusts, as tables.
+
+Source: U.S. Securities and Exchange Commission, EDGAR. Each trust files a Form 10-D every month with the
+servicer's monthly report as Exhibit 99.1. The reports were read with autoabs/servicer_report.py; each row
+below is one report (one payment date).
+
+  sdart_2022_1_servicer_reports.csv   Santander Drive Auto Receivables Trust 2022-1, CIK 1905242, 44 reports
+  sdart_2024_1_servicer_reports.csv   Santander Drive Auto Receivables Trust 2024-1, 35 reports
+  sdart_2025_1_servicer_reports.csv   Santander Drive Auto Receivables Trust 2025-1, 23 reports
+  sdart_2026_1_servicer_reports.csv   Santander Drive Auto Receivables Trust 2026-1, CIK 2105961, 10 reports
+
+Retrieved 26 December 2026. The identifiers of all deals used are in autoloop/vintage_deals.json.
+Deal terms in autoabs/deals/sdart_2026_1.json are from the trust's prospectus (Rule 424(b)(5), filed
+20 February 2026, accession 0001193125-26-061442), as are the tables in sdart_2026_1_abs_tables.json.
+
+treasury/DGS*.csv
+  Treasury constant-maturity yields, daily, from 2024. Federal Reserve H.15 via FRED:
+  https://fred.stlouisfed.org/graph/fredgraph.csv?id=<series>   (DGS1MO, DGS3MO, DGS6MO, DGS1, DGS2, DGS3, DGS5, DGS7)
+
+new_issue_spreads.csv
+  Pricing of new subprime auto ABS deals, one row per class: average life, spread over the interpolated
+  Treasury curve, yield, coupon and price, as stated in each deal's pricing term sheet (Form FWP, filed
+  under Rule 433). The accession number of each term sheet is in the table. Deals: Santander Drive 2025-1
+  to 2026-1, Exeter 2026-1 to 2026-5, Bridgecrest 2026-2 and 2026-4, CarMax Select 2026-A to 2026-C.
+
+sdart_2026_1_fund_holdings.csv
+  Holdings of Santander Drive 2026-1 notes reported by registered funds in their monthly portfolio reports
+  (Form N-PORT, public for the last month of each fund's quarter). One row per holding: face amount, value,
+  and price = value / face. Found with the SEC's full-text search on the deal's name and on each class's
+  CUSIP; the accession number of each report is in the table. Funds are identified by SEC series id. Where
+  a fund filed twice for a month, the later report is kept. These are the funds' valuations, not trades.
+  Rebuild with: python run_autoabs_fund_marks.py --download "Santander Drive Auto Receivables Trust 2026-1"
+
+exeter_static_pools.csv
+  Month-by-month history of the 29 Exeter Automobile Receivables Trust transactions issued from 2021-1 to
+  2026-4: cumulative gross and net loss and pool factor (% of the cut-off pool), loans 31-60, 61-90 and
+  over 90 days late (% of the pool outstanding) and prepayment speed, to 30 September 2026, with each
+  pool's size, weighted average FICO score and whether it was selected to leave out the sponsor's strongest
+  borrowers. From Annex A (static pool information) of the Exeter 2026-5 prospectus, filed under Rule
+  424(b)(5) on 2026-12-10, SEC accession 0000929638-26-004660. One row printed after a transaction had been
+  redeemed was dropped (2021-1, month 57).
+
+Exeter loan-level files (not stored here)
+  Monthly loan-level files (Form ABS-EE) of Exeter 2021-1, 2022-1, 2023-1, 2024-1, 2025-1 and 2026-1 in full,
+  the first four files of the other 23 transactions, and the file filed with the Exeter 2026-5 prospectus,
+  downloaded with autoloop/loan_level.py. In 28 transactions a file's balance and lateness match the table
+  above exactly at a known month, which is how each is placed on its history (autoabs/shelf.py).
+  The Exeter 2026-5 terms are in autoabs/deals/eart_2026_5.json, from the same prospectus; its tables of
+  note balances at six prepayment speeds are in autoabs/deals/eart_2026_5_abs_tables.json.
+
+static_pool_panel.csv, static_pool_prospectus_dates.json
+  Month-by-month history of 444 securitised pools of 12 auto lenders issued from April 2005 to August 2026:
+  cumulative net loss (% of the original pool) for every deal, and where the lender prints them cumulative gross
+  loss, loans 31-60, 61-90, 91-120 or over 90 days late, pool factor (%), note factor and prepayment speed.
+  Read by autoabs/static_pools.py from the static pool tables of 41 prospectuses filed under Rule 424(b)(5):
+    Exeter (EART) 2026-5, 2024-1, 2022-1, 2021-1; Santander Drive (SDART) 2026-1, 2022-1, 2019-3, 2017-1, 2014-3;
+    Drive (DRIVE) 2025-1, 2024-2, 2021-3, 2020-1, 2017-1; AmeriCredit (AMCAR) 2024-1, 2023-2, 2022-1, 2019-3,
+    2017-1, 2014-3; Bridgecrest (BLAST) 2026-4, 2024-1, 2023-1, which also show its earlier DT Auto (DTAOT)
+    deals; CarMax (CARMX) 2026-4, 2022-1, 2019-3, 2017-1, 2014-3, 2012-1, 2010-2; World Omni (WOART) 2026-D,
+    2022-A, 2019-C, 2017-A; GM Financial (GMCAR) 2026-4, 2022-1, 2019-3; Carvana (CRVNA) 2026-P3; Toyota (TAOT)
+    2026-A; CarMax Select (CMXS) 2026-C; World Omni Select (WOSAT) 2026-A.
+  Each prospectus shows about five years of earlier deals, so several are joined for each lender. Where two show
+  the same deal and month they agree: of 5,478 such months, 7 differ by more than 0.02 points (restated figures;
+  the newer prospectus is kept). `start` is the deal's first month as a count of months (pandas Period ordinal),
+  taken as the month its own prospectus was filed (the json file); a deal with no public prospectus is dated from
+  the others, since every deal still outstanding in a prospectus has been reported to the same month
+  (`public` false); three DT Auto deals of 2018 that had been repaid before every prospectus showing them are
+  placed within their year by their order (`start_exact` false). Subprime lenders' crisis-era pools are not
+  here: before about 2012 they published this history on their own websites, not in the prospectus.
+  Rebuild with: SEC_USER_AGENT="Name email" python run_autoabs_static_panel.py FOLDER --download
+
+fund_marks_auto_abs.csv, fund_marks_class_lives.csv, treasury/month_end_2019_2026.csv
+  Monthly valuations of auto ABS classes by registered funds, September 2019 to July 2026: 42,591 marks on
+  2,018 securities of 474 deals from 18 shelves. From the SEC's Form N-PORT data sets (quarterly files of every
+  fund's reported holdings, sec.gov/data-research/sec-markets-data/form-n-port-data-sets), 2019 Q4 to 2026 Q3:
+  255,372 holdings by 1,821 funds whose issuer or title names one of the shelves. One row per security (CUSIP)
+  and month: the median price across funds (value over face), the number of funds, the coupon, the deal's age,
+  the class's estimated remaining life, and the yield and spread over Treasuries that follow. Deal and class are
+  read from the funds' own descriptions, taking the commonest reading of each security; 16% of securities whose
+  class no fund names are left out. A deal's start is the date its prospectus was filed, or for deals with no
+  public prospectus a month before a fund first reports it. fund_marks_class_lives.csv gives, for each shelf and
+  class, the months from issue at which the class usually starts to pay down and is last seen, measured from how
+  funds' balances fall (Bridgecrest's shelf, too new to have run its course, takes those of its earlier DT Auto
+  shelf). The Treasury file is month-end par yields from home.treasury.gov. These are valuations,
+  mostly from pricing services, not trades.
+  Rebuild with: SEC_USER_AGENT="Name email" python run_autoabs_market_marks.py --download FOLDER
+
+
+hurdle/  (benchmarks for the tests of use of capital, autoabs/capital.py)
+  treasury_hqm_par_yields.csv        The Treasury High Quality Market corporate bond yield curve: monthly average par yields of
+                                     corporate bonds rated A or better at 2, 5, 10 and 30 years, from January 2019.
+                                     home.treasury.gov/system/files/226/hqm_qh_pars.xls, read 28 December 2026.
+  treasury_monthly_average_yields.csv  Monthly averages of the Treasury's daily par yield curve at 2, 5 and 10 years, so that the
+                                     two are compared on the same basis. home.treasury.gov daily Treasury par yield curve rates.
+  sp_default_rates_2026.csv          Share of ratings that defaulted or were paid off within one, three and ten years to 31 December
+                                     2025, by rating at the start, for corporate issuers and for "other asset-backed securities". From
+                                     S&P Global Ratings' Form NRSRO, Exhibit 1, filed with the SEC on 26 March 2026 (accession
+                                     0001650548-26-000001). Each is one cohort of ratings, not a long-run average.
+  benchmarks.json                    Point readings, each with its date: the ICE BofA option-adjusted spreads of the BBB corporate
+                                     index and the BB and single-B high-yield indices (as shown on fred.stlouisfed.org; the download
+                                     service was not reachable on 28 December 2026, so the values are the latest shown on its series
+                                     pages); SOFR (Federal Reserve Bank of New York reference rates); the median, 10th and 90th
+                                     percentile haircuts on asset-backed securities in tri-party repo (Federal Reserve Bank of New
+                                     York, Tri-Party/GCF Repo Statistics, 9 December 2026). The spread over SOFR at which
+                                     asset-backed securities are financed is an ASSUMPTION (50 and 100 basis points): no public
+                                     series gives it.

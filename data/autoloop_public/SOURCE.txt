@@ -1,0 +1,24 @@
+Public data for calibrating the closed-loop auto credit model. Retrieved 2026-12-23.
+
+fred/<ID>.csv   https://fred.stlouisfed.org/graph/fredgraph.csv?id=<ID>
+  UNRATE            unemployment rate, monthly
+  NROU              noncyclical rate of unemployment (CBO), quarterly
+  CUSR0000SETA02    CPI, used cars and trucks, seasonally adjusted, monthly
+  CUSR0000SETA01    CPI, new vehicles, seasonally adjusted, monthly
+  CPIAUCSL          CPI, all items, monthly
+  AISRSA            auto inventory/sales ratio, monthly
+  TOTALSA           total vehicle sales, monthly
+  TERMCBAUTO48NS    commercial bank rate on 48-month new car loans
+  STDSAUTO          net percent of banks tightening standards on auto loans (Fed loan officer survey), quarterly, from 2011
+  STDSOTHCONS       same, other consumer loans
+  DRCLACBS, CORCACBS  delinquency and charge-off rates on consumer loans at commercial banks
+
+nyfed/HHD_C_Report_2026Q3.xlsx
+  https://www.newyorkfed.org/medialibrary/interactives/householdcredit/data/xls/HHD_C_Report_2026Q3.xlsx
+  New York Fed Quarterly Report on Household Debt and Credit, data workbook (Consumer Credit Panel/Equifax).
+  Used: page 3 (auto balances), page 8 (auto originations by credit score), page 9 (score distribution of
+  auto originations), page 13 (new 30+ day delinquent auto balances), page 14 (new 90+ day delinquent auto balances).
+
+Added 2026-12-26:
+  fred/DTCTLVENANM  average amount financed, new car loans at finance companies, monthly from 2008
+  nyfed page 12     percent of auto loan balance 90+ days delinquent (the stock, as against the flows on pages 13-14)

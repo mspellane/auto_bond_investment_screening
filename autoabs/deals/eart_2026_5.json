@@ -1,0 +1,192 @@
+{
+ "name": "Exeter Automobile Receivables Trust 2026-5",
+ "source": "Prospectus filed under Rule 424(b)(5) on 2026-12-10, SEC accession 0000929638-26-004660",
+ "cik": 2162931,
+ "cutoff_date": "2026-11-16",
+ "closing_date": "2026-12-16",
+ "first_payment_date": "2027-01-15",
+ "pool_balance_cutoff": 1049472269.71,
+ "classes": [
+  {
+   "name": "A-1",
+   "balance": 99400000,
+   "coupon": 0.04615,
+   "day_count": "actual/360",
+   "final_payment": "2027-12"
+  },
+  {
+   "name": "A-2",
+   "balance": 203485000,
+   "coupon": 0.0515,
+   "day_count": "30/360",
+   "final_payment": "2029-09"
+  },
+  {
+   "name": "A-3",
+   "balance": 203485000,
+   "coupon": 0.0531,
+   "day_count": "30/360",
+   "final_payment": "2031-02"
+  },
+  {
+   "name": "B",
+   "balance": 109140000,
+   "coupon": 0.0552,
+   "day_count": "30/360",
+   "final_payment": "2031-10"
+  },
+  {
+   "name": "C",
+   "balance": 109670000,
+   "coupon": 0.0582,
+   "day_count": "30/360",
+   "final_payment": "2033-05"
+  },
+  {
+   "name": "D",
+   "balance": 160570000,
+   "coupon": 0.0622,
+   "day_count": "30/360",
+   "final_payment": "2033-05"
+  },
+  {
+   "name": "E",
+   "balance": 81330000,
+   "coupon": 0.0855,
+   "day_count": "30/360",
+   "final_payment": "2034-12"
+  }
+ ],
+ "residual_note": {
+  "name": "N",
+  "balance": 25000000,
+  "coupon": 0.0817,
+  "day_count": "30/360",
+  "final_payment": "2034-12"
+ },
+ "residual_note_reserve_pct": 0.002,
+ "servicing_fee": 0.025,
+ "administration_fee": 0.0,
+ "trustee_fees_annual": 72500.0,
+ "trustee_fee_cap_annual": 350000.0,
+ "target_oc_pct_of_current_pool": 0.141,
+ "target_oc_pct_of_cutoff_pool": 0.015,
+ "oc_rule": "greater_of",
+ "reserve_pct_of_cutoff_pool": 0.01,
+ "cleanup_call_pct": 0.05,
+ "first_collection_days": 45,
+ "prospectus_assumptions": {
+  "note": "Assumptions behind the prospectus tables of note balances at various prepayment speeds; coupons there were set before pricing. Pools marked early_payments make a payment in November 2026 as well as December, both in the first collection period.",
+  "coupons": {
+   "A-1": 0.04844,
+   "A-2": 0.0542,
+   "A-3": 0.0557,
+   "B": 0.0583,
+   "C": 0.0624,
+   "D": 0.0665,
+   "E": 0.0847,
+   "N": 0.0788
+  },
+  "trustee_fees_monthly": 6041.67,
+  "pools": [
+   {
+    "balance": 260695.46,
+    "rate": 0.19873,
+    "original_term": 71,
+    "remaining_term": 9,
+    "early_payments": 1
+   },
+   {
+    "balance": 1739320.85,
+    "rate": 0.20829,
+    "original_term": 72,
+    "remaining_term": 19,
+    "early_payments": 1
+   },
+   {
+    "balance": 990393.01,
+    "rate": 0.20005,
+    "original_term": 61,
+    "remaining_term": 30,
+    "early_payments": 1
+   },
+   {
+    "balance": 1205700.49,
+    "rate": 0.17866,
+    "original_term": 54,
+    "remaining_term": 46,
+    "early_payments": 1
+   },
+   {
+    "balance": 10828514.27,
+    "rate": 0.22531,
+    "original_term": 61,
+    "remaining_term": 58,
+    "early_payments": 1
+   },
+   {
+    "balance": 128344038.91,
+    "rate": 0.22663,
+    "original_term": 71,
+    "remaining_term": 70,
+    "early_payments": 1
+   },
+   {
+    "balance": 386405649.41,
+    "rate": 0.20148,
+    "original_term": 78,
+    "remaining_term": 77,
+    "early_payments": 1
+   },
+   {
+    "balance": 240367.73,
+    "rate": 0.20005,
+    "original_term": 71,
+    "remaining_term": 10,
+    "early_payments": 0
+   },
+   {
+    "balance": 1071614.61,
+    "rate": 0.20406,
+    "original_term": 72,
+    "remaining_term": 19,
+    "early_payments": 0
+   },
+   {
+    "balance": 776376.75,
+    "rate": 0.18178,
+    "original_term": 62,
+    "remaining_term": 30,
+    "early_payments": 0
+   },
+   {
+    "balance": 1350213.11,
+    "rate": 0.18018,
+    "original_term": 53,
+    "remaining_term": 45,
+    "early_payments": 0
+   },
+   {
+    "balance": 12284989.37,
+    "rate": 0.22607,
+    "original_term": 61,
+    "remaining_term": 58,
+    "early_payments": 0
+   },
+   {
+    "balance": 126019925.53,
+    "rate": 0.22747,
+    "original_term": 71,
+    "remaining_term": 70,
+    "early_payments": 0
+   },
+   {
+    "balance": 377954470.21,
+    "rate": 0.19996,
+    "original_term": 78,
+    "remaining_term": 77,
+    "early_payments": 0
+   }
+  ]
+ }
+}

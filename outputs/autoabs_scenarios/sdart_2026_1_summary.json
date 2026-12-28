@@ -1,0 +1,55 @@
+{
+ "deal": "Santander Drive Auto Receivables Trust 2026-1",
+ "scenarios": 3000,
+ "weights": {
+  "fades": 0.3333333333333333,
+  "persists": 0.3333333333333333,
+  "worsens": 0.3333333333333333
+ },
+ "net_loss_to_date_pct": 3.2780069730909074,
+ "lifetime_net_loss_pct": {
+  "mean": 11.350741006256538,
+  "p05": 7.355136325171493,
+  "median": 10.794321887829252,
+  "p95": 16.81537989342145,
+  "p99": 19.82283470555438,
+  "max": 24.39783575628142
+ },
+ "deal_levels": {
+  "entry": 1.0786440922398504,
+  "severity_added": -0.013241242209739433,
+  "prepay": 1.3140100265490329,
+  "interest_on_late": 0.45210846446894115
+ },
+ "lender_response": {
+  "entry": 0.5227806184999227,
+  "exit": 0.8497852209886383,
+  "to_changes_from_today_only": false
+ },
+ "base_case_loss_pct": 11.277114060245147,
+ "largest_pool_loss_tested_pct": 30.87580231144356,
+ "new_issue": false,
+ "pool_mix": 1.0,
+ "level_sd": 0.15,
+ "record": {
+  "deals": 148,
+  "age_months": 10,
+  "first_year": 2012,
+  "last_year": 2023,
+  "lenders": 5,
+  "typical_error_log": 0.26442608273323037,
+  "median_log": -0.0805670436781376,
+  "share_lower_pct": 59.45945945945946,
+  "largest_multiple": 1.853044451315718,
+  "largest_rate": 3.137338925912465,
+  "rate_p95": 1.9795653675723262,
+  "highest_loss_engine_pct": 30.87580231144356,
+  "share_above_pct": {
+   "20": 21.62162162162162,
+   "40": 8.108108108108109,
+   "60": 2.7027027027027026,
+   "80": 1.3513513513513513,
+   "110": 0.0
+  }
+ }
+}

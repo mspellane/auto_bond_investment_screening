@@ -1,0 +1,8 @@
+{
+ "lender": "Santander Drive",
+ "config": "condition",
+ "entry": 0.5227806184999227,
+ "exit": 0.8497852209886383,
+ "entry_older_deals_only": 0.7211940704552997,
+ "exit_older_deals_only": 0.810820703311967
+}

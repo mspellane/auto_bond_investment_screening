@@ -1,0 +1,602 @@
+{
+ "horizon_months": 36,
+ "deals": 444,
+ "deal_months": 16867,
+ "lenders": 12,
+ "first_issue": "2005-04",
+ "last_issue": "2026-08",
+ "simple": {
+  "error_by_age": {
+   "prime": {
+    "at issue": 0.534,
+    "6m": 0.454,
+    "9m": 0.315,
+    "12m": 0.265,
+    "18m": 0.191,
+    "24m": 0.124,
+    "deals": 92.0
+   },
+   "subprime": {
+    "at issue": 0.433,
+    "6m": 0.383,
+    "9m": 0.283,
+    "12m": 0.218,
+    "18m": 0.154,
+    "24m": 0.098,
+    "deals": 133.0
+   },
+   "all": {
+    "at issue": 0.477,
+    "6m": 0.413,
+    "9m": 0.297,
+    "12m": 0.238,
+    "18m": 0.17,
+    "24m": 0.109,
+    "deals": 225.0
+   }
+  },
+  "by_year": {
+   "2009": {
+    "error at issue": 1.061,
+    "average miss (+ = projected too high)": 1.061,
+    "deals": 1.0
+   },
+   "2010": {
+    "error at issue": 0.662,
+    "average miss (+ = projected too high)": 0.537,
+    "deals": 3.0
+   },
+   "2011": {
+    "error at issue": 0.239,
+    "average miss (+ = projected too high)": 0.239,
+    "deals": 1.0
+   },
+   "2012": {
+    "error at issue": 0.219,
+    "average miss (+ = projected too high)": 0.117,
+    "deals": 4.0
+   },
+   "2013": {
+    "error at issue": 0.48,
+    "average miss (+ = projected too high)": -0.1,
+    "deals": 14.0
+   },
+   "2014": {
+    "error at issue": 0.352,
+    "average miss (+ = projected too high)": -0.26,
+    "deals": 12.0
+   },
+   "2015": {
+    "error at issue": 0.266,
+    "average miss (+ = projected too high)": -0.177,
+    "deals": 15.0
+   },
+   "2016": {
+    "error at issue": 0.238,
+    "average miss (+ = projected too high)": -0.054,
+    "deals": 12.0
+   },
+   "2017": {
+    "error at issue": 0.295,
+    "average miss (+ = projected too high)": 0.262,
+    "deals": 21.0
+   },
+   "2018": {
+    "error at issue": 0.367,
+    "average miss (+ = projected too high)": 0.317,
+    "deals": 29.0
+   },
+   "2019": {
+    "error at issue": 0.491,
+    "average miss (+ = projected too high)": 0.438,
+    "deals": 16.0
+   },
+   "2020": {
+    "error at issue": 0.787,
+    "average miss (+ = projected too high)": 0.737,
+    "deals": 11.0
+   },
+   "2021": {
+    "error at issue": 0.444,
+    "average miss (+ = projected too high)": -0.069,
+    "deals": 31.0
+   },
+   "2022": {
+    "error at issue": 0.628,
+    "average miss (+ = projected too high)": -0.489,
+    "deals": 35.0
+   },
+   "2023": {
+    "error at issue": 0.538,
+    "average miss (+ = projected too high)": -0.367,
+    "deals": 20.0
+   }
+  },
+  "honesty": {
+   "6m": {
+    "spread among the lender's finished deals": 0.214,
+    "actual error": 0.417,
+    "outcomes within one spread (68% if honest)": 0.36
+   },
+   "9m": {
+    "spread among the lender's finished deals": 0.142,
+    "actual error": 0.303,
+    "outcomes within one spread (68% if honest)": 0.356
+   },
+   "12m": {
+    "spread among the lender's finished deals": 0.103,
+    "actual error": 0.239,
+    "outcomes within one spread (68% if honest)": 0.394
+   },
+   "18m": {
+    "spread among the lender's finished deals": 0.081,
+    "actual error": 0.17,
+    "outcomes within one spread (68% if honest)": 0.477
+   },
+   "24m": {
+    "spread among the lender's finished deals": 0.045,
+    "actual error": 0.11,
+    "outcomes within one spread (68% if honest)": 0.458
+   }
+  }
+ },
+ "three_parts": {
+  "correlation_between_subprime_lenders": [
+   0.42,
+   0.96
+  ],
+  "explained": {
+   "prime": 0.82,
+   "subprime": 0.9
+  },
+  "environment_moves": {
+   "prime": {
+    "12 months": {
+     "sd": 0.31,
+     "p95": 0.33,
+     "largest": 0.4
+    },
+    "24 months": {
+     "sd": 0.49,
+     "p95": 0.58,
+     "largest": 0.67
+    },
+    "36 months": {
+     "sd": 0.6,
+     "p95": 0.76,
+     "largest": 0.92
+    }
+   },
+   "subprime": {
+    "12 months": {
+     "sd": 0.25,
+     "p95": 0.26,
+     "largest": 0.35
+    },
+    "24 months": {
+     "sd": 0.4,
+     "p95": 0.46,
+     "largest": 0.49
+    },
+    "36 months": {
+     "sd": 0.51,
+     "p95": 0.63,
+     "largest": 0.64
+    }
+   }
+  }
+ },
+ "pool_only": {
+  "near prime": {
+   "at issue": 0.092,
+   "6m": 0.069,
+   "9m": 0.049,
+   "12m": 0.065,
+   "18m": 0.005,
+   "24m": 0.037,
+   "deals": 1.0
+  },
+  "prime": {
+   "at issue": 0.325,
+   "6m": 0.253,
+   "9m": 0.151,
+   "12m": 0.105,
+   "18m": 0.07,
+   "24m": 0.044,
+   "deals": 101.0
+  },
+  "subprime": {
+   "at issue": 0.229,
+   "6m": 0.21,
+   "9m": 0.124,
+   "12m": 0.085,
+   "18m": 0.053,
+   "24m": 0.032,
+   "deals": 156.0
+  },
+  "all": {
+   "at issue": 0.27,
+   "6m": 0.227,
+   "9m": 0.135,
+   "12m": 0.093,
+   "18m": 0.06,
+   "24m": 0.037,
+   "deals": 258.0
+  }
+ },
+ "used_prices": {
+  "environment": {
+   "prime, all months": {
+    "coefficient": -4.68,
+    "t": -8.93,
+    "explained beyond trend and season": 0.56,
+    "months": 237,
+    "price range": "-0.12 to +0.30"
+   },
+   "prime, before March 2020": {
+    "coefficient": -1.92,
+    "t": -5.08,
+    "explained beyond trend and season": 0.2,
+    "months": 158,
+    "price range": "-0.12 to +0.06"
+   },
+   "prime, from March 2020": {
+    "coefficient": -3.9,
+    "t": -4.06,
+    "explained beyond trend and season": 0.48,
+    "months": 79,
+    "price range": "-0.05 to +0.30"
+   },
+   "subprime, all months": {
+    "coefficient": -3.91,
+    "t": -3.63,
+    "explained beyond trend and season": 0.53,
+    "months": 194,
+    "price range": "-0.05 to +0.30"
+   },
+   "subprime, before March 2020": {
+    "coefficient": -3.69,
+    "t": -5.28,
+    "explained beyond trend and season": 0.3,
+    "months": 115,
+    "price range": "-0.05 to +0.06"
+   },
+   "subprime, from March 2020": {
+    "coefficient": -1.7,
+    "t": -3.4,
+    "explained beyond trend and season": 0.27,
+    "months": 79,
+    "price range": "-0.05 to +0.30"
+   }
+  },
+  "pool_quality": {
+   "subprime": {
+    "coefficient": 3.44,
+    "t": 5.63,
+    "explained beyond lender and trend": 0.5,
+    "deals": 218,
+    "price range": "-0.10 to +0.27"
+   },
+   "prime": {
+    "coefficient": 1.37,
+    "t": 3.37,
+    "explained beyond lender and trend": 0.13,
+    "deals": 184,
+    "price range": "-0.10 to +0.27"
+   },
+   "subprime issued before 2020": {
+    "coefficient": 1.5,
+    "t": 1.63,
+    "explained beyond lender and trend": 0.07,
+    "deals": 128,
+    "price range": "-0.10 to +0.06"
+   },
+   "subprime issued 2020 on": {
+    "coefficient": 1.95,
+    "t": 8.18,
+    "explained beyond lender and trend": 0.59,
+    "deals": 90,
+    "price range": "-0.02 to +0.27"
+   },
+   "prime issued before 2020": {
+    "coefficient": 0.39,
+    "t": 0.46,
+    "explained beyond lender and trend": 0.0,
+    "deals": 81,
+    "price range": "-0.10 to +0.06"
+   }
+  }
+ },
+ "real_time": {
+  "all": {
+   "simple": {
+    "at issue": 0.477,
+    "6m": 0.413,
+    "9m": 0.297,
+    "12m": 0.238,
+    "18m": 0.17,
+    "24m": 0.109
+   },
+   "three parts, environment stays where it is": {
+    "at issue": 0.624,
+    "6m": 0.485,
+    "9m": 0.325,
+    "12m": 0.239,
+    "18m": 0.135,
+    "24m": 0.077
+   },
+   "three parts, used prices drift back to trend": {
+    "at issue": 0.641,
+    "6m": 0.452,
+    "9m": 0.31,
+    "12m": 0.233,
+    "18m": 0.141,
+    "24m": 0.081
+   },
+   "three parts, used prices known in advance": {
+    "at issue": 0.579,
+    "6m": 0.423,
+    "9m": 0.298,
+    "12m": 0.226,
+    "18m": 0.141,
+    "24m": 0.075
+   }
+  },
+  "prime": {
+   "simple": {
+    "at issue": 0.534,
+    "6m": 0.454,
+    "9m": 0.315,
+    "12m": 0.265,
+    "18m": 0.191,
+    "24m": 0.124
+   },
+   "three parts, environment stays where it is": {
+    "at issue": 0.819,
+    "6m": 0.617,
+    "9m": 0.397,
+    "12m": 0.283,
+    "18m": 0.149,
+    "24m": 0.086
+   },
+   "three parts, used prices drift back to trend": {
+    "at issue": 0.851,
+    "6m": 0.555,
+    "9m": 0.341,
+    "12m": 0.23,
+    "18m": 0.131,
+    "24m": 0.085
+   },
+   "three parts, used prices known in advance": {
+    "at issue": 0.73,
+    "6m": 0.478,
+    "9m": 0.296,
+    "12m": 0.216,
+    "18m": 0.135,
+    "24m": 0.076
+   }
+  },
+  "subprime": {
+   "simple": {
+    "at issue": 0.433,
+    "6m": 0.383,
+    "9m": 0.283,
+    "12m": 0.218,
+    "18m": 0.154,
+    "24m": 0.098
+   },
+   "three parts, environment stays where it is": {
+    "at issue": 0.442,
+    "6m": 0.367,
+    "9m": 0.263,
+    "12m": 0.204,
+    "18m": 0.125,
+    "24m": 0.07
+   },
+   "three parts, used prices drift back to trend": {
+    "at issue": 0.439,
+    "6m": 0.365,
+    "9m": 0.287,
+    "12m": 0.235,
+    "18m": 0.147,
+    "24m": 0.079
+   },
+   "three parts, used prices known in advance": {
+    "at issue": 0.445,
+    "6m": 0.38,
+    "9m": 0.299,
+    "12m": 0.232,
+    "18m": 0.146,
+    "24m": 0.073
+   }
+  },
+  "issued 2012-2019": {
+   "simple": {
+    "at issue": 0.363,
+    "6m": 0.375,
+    "9m": 0.268,
+    "12m": 0.195,
+    "18m": 0.138,
+    "24m": 0.093
+   },
+   "three parts, environment stays where it is": {
+    "at issue": 0.41,
+    "6m": 0.331,
+    "9m": 0.251,
+    "12m": 0.207,
+    "18m": 0.13,
+    "24m": 0.08
+   },
+   "three parts, used prices drift back to trend": {
+    "at issue": 0.403,
+    "6m": 0.326,
+    "9m": 0.248,
+    "12m": 0.197,
+    "18m": 0.121,
+    "24m": 0.08
+   },
+   "three parts, used prices known in advance": {
+    "at issue": 0.379,
+    "6m": 0.297,
+    "9m": 0.203,
+    "12m": 0.154,
+    "18m": 0.104,
+    "24m": 0.069
+   }
+  },
+  "issued 2020 on": {
+   "simple": {
+    "at issue": 0.579,
+    "6m": 0.461,
+    "9m": 0.333,
+    "12m": 0.286,
+    "18m": 0.207,
+    "24m": 0.129
+   },
+   "three parts, environment stays where it is": {
+    "at issue": 0.812,
+    "6m": 0.628,
+    "9m": 0.401,
+    "12m": 0.279,
+    "18m": 0.143,
+    "24m": 0.074
+   },
+   "three parts, used prices drift back to trend": {
+    "at issue": 0.846,
+    "6m": 0.572,
+    "9m": 0.377,
+    "12m": 0.274,
+    "18m": 0.164,
+    "24m": 0.085
+   },
+   "three parts, used prices known in advance": {
+    "at issue": 0.751,
+    "6m": 0.54,
+    "9m": 0.388,
+    "12m": 0.294,
+    "18m": 0.18,
+    "24m": 0.082
+   }
+  }
+ },
+ "frequency_above_projection": {
+  "prime": {
+   "at issue": {
+    "20%": 38.0,
+    "40%": 33.7,
+    "60%": 26.1,
+    "80%": 19.6,
+    "110%": 15.2,
+    "came in lower": 47.8
+   },
+   "6m": {
+    "20%": 34.8,
+    "40%": 23.9,
+    "60%": 18.5,
+    "80%": 16.3,
+    "110%": 12.0,
+    "came in lower": 48.9
+   },
+   "9m": {
+    "20%": 30.4,
+    "40%": 18.5,
+    "60%": 15.2,
+    "80%": 10.9,
+    "110%": 3.3,
+    "came in lower": 52.2
+   },
+   "12m": {
+    "20%": 25.0,
+    "40%": 14.1,
+    "60%": 9.8,
+    "80%": 4.3,
+    "110%": 2.2,
+    "came in lower": 45.7
+   },
+   "18m": {
+    "20%": 18.5,
+    "40%": 8.7,
+    "60%": 4.3,
+    "80%": 2.2,
+    "110%": 0.0,
+    "came in lower": 46.7
+   },
+   "24m": {
+    "20%": 7.6,
+    "40%": 2.2,
+    "60%": 0.0,
+    "80%": 0.0,
+    "110%": 0.0,
+    "came in lower": 48.9
+   }
+  },
+  "subprime": {
+   "at issue": {
+    "20%": 32.3,
+    "40%": 20.3,
+    "60%": 9.0,
+    "80%": 5.3,
+    "110%": 2.3,
+    "came in lower": 57.9
+   },
+   "6m": {
+    "20%": 25.6,
+    "40%": 14.3,
+    "60%": 8.3,
+    "80%": 3.8,
+    "110%": 0.8,
+    "came in lower": 58.6
+   },
+   "9m": {
+    "20%": 20.3,
+    "40%": 9.8,
+    "60%": 1.5,
+    "80%": 0.8,
+    "110%": 0.0,
+    "came in lower": 60.2
+   },
+   "12m": {
+    "20%": 18.8,
+    "40%": 3.8,
+    "60%": 1.5,
+    "80%": 0.0,
+    "110%": 0.0,
+    "came in lower": 61.7
+   },
+   "18m": {
+    "20%": 7.5,
+    "40%": 1.5,
+    "60%": 0.0,
+    "80%": 0.0,
+    "110%": 0.0,
+    "came in lower": 50.4
+   },
+   "24m": {
+    "20%": 4.5,
+    "40%": 0.0,
+    "60%": 0.0,
+    "80%": 0.0,
+    "110%": 0.0,
+    "came in lower": 47.4
+   }
+  }
+ },
+ "share_common": {
+  "prime": {
+   "at issue": 0.61,
+   "6m": 0.67,
+   "9m": 0.75,
+   "12m": 0.83,
+   "18m": 0.86,
+   "24m": 0.87
+  },
+  "subprime": {
+   "at issue": 0.76,
+   "6m": 0.68,
+   "9m": 0.83,
+   "12m": 0.86,
+   "18m": 0.88,
+   "24m": 0.89
+  }
+ }
+}

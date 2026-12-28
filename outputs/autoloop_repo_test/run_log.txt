@@ -1,0 +1,24 @@
+Repossession share held fixed, everything else refitted:
+ repo_share_of_auction_units  log_posterior  log_likelihood  price_r2  default_r2   c_u   c_a   c_n   eps  theta1  price_elasticity_to_repos  log_likelihood_vs_best
+                       0.005       1405.751        1422.598     0.810       0.711 0.002 0.088 0.298 1.760   0.594                     -0.002                  -1.926
+                       0.050       1409.823        1424.338     0.815       0.720 0.001 0.033 0.223 1.113   1.076                     -0.029                  -0.186
+                       0.100       1410.892        1423.930     0.816       0.713 0.002 0.022 0.294 1.629   1.197                     -0.045                  -0.594
+                       0.200       1411.491        1424.524     0.817       0.719 0.002 0.059 0.456 2.800   0.926                     -0.059                   0.000
+                       0.300       1400.957        1415.751     0.806       0.721 0.003 0.323 0.549 3.554   1.346                     -0.072                  -8.773
+                       0.380       1401.196        1422.701     0.819       0.703 0.002 0.032 0.577 3.538   1.231                     -0.092                  -1.823
+
+Quarterly change in the used-price gap on changes in the repossession proxy (90 quarters, R2 0.40):
+                coefficient  std_error
+intercept            0.0011     0.0024
+d_repos             -0.1142     0.0632
+d_repos_lag1         0.0888     0.0820
+d_repos_lag2        -0.1465     0.0622
+d_inventory         -0.0428     0.0188
+d_unemployment      -0.0030     0.0022
+support              0.0231     0.0102
+Sum of the three repossession coefficients: -0.172 (2004-2019 only: -0.124, R2 0.19).
+A negative sum means more repossessions go with lower prices. Standard errors ignore persistence.
+
+Repossession proxy growth: 2022 to 2023 31%, 2022 to 2024 52%. Published estimates of repossession counts: +23% and +43% (derived from +16% for 2023-24 and +43% for 2022-24).
+
+Wrote results to outputs/autoloop_repo_test

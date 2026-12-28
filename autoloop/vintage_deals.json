@@ -1,0 +1,314 @@
+{
+ "AmeriCredit Automobile Receivables Trust 2017-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2017,
+  "cik": 1694010
+ },
+ "AmeriCredit Automobile Receivables Trust 2018-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2018,
+  "cik": 1729361
+ },
+ "AmeriCredit Automobile Receivables Trust 2019-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2019,
+  "cik": 1765880
+ },
+ "AmeriCredit Automobile Receivables Trust 2020-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2020,
+  "cik": 1801390
+ },
+ "AmeriCredit Automobile Receivables Trust 2021-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2021,
+  "cik": 1843443
+ },
+ "AmeriCredit Automobile Receivables Trust 2022-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2022,
+  "cik": 1910595
+ },
+ "AmeriCredit Automobile Receivables Trust 2023-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2023,
+  "cik": 1963240
+ },
+ "AmeriCredit Automobile Receivables Trust 2024-1": {
+  "lender": "AmeriCredit",
+  "tier": "subprime",
+  "vintage": 2024,
+  "cik": 2020251
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2018-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2018,
+  "cik": 1724128
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2019-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2019,
+  "cik": 1760283
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2020-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2020,
+  "cik": 1795772
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2021-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2021,
+  "cik": 1834699
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2022-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2022,
+  "cik": 1896310
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2023-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2023,
+  "cik": 1957685
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2024-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2024,
+  "cik": 2003007
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2025-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2025,
+  "cik": 2047316
+ },
+ "GM Financial Consumer Automobile Receivables Trust 2026-1": {
+  "lender": "GM Financial",
+  "tier": "prime",
+  "vintage": 2026,
+  "cik": 2099048
+ },
+ "World Omni Auto Receivables Trust 2017-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2017,
+  "cik": 1702011
+ },
+ "World Omni Auto Receivables Trust 2018-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2018,
+  "cik": 1724588
+ },
+ "World Omni Auto Receivables Trust 2019-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2019,
+  "cik": 1762287
+ },
+ "World Omni Auto Receivables Trust 2020-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2020,
+  "cik": 1800398
+ },
+ "World Omni Auto Receivables Trust 2021-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2021,
+  "cik": 1836809
+ },
+ "World Omni Auto Receivables Trust 2022-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2022,
+  "cik": 1905216
+ },
+ "World Omni Auto Receivables Trust 2023-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2023,
+  "cik": 1959508
+ },
+ "World Omni Auto Receivables Trust 2024-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2024,
+  "cik": 2007987
+ },
+ "World Omni Auto Receivables Trust 2025-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2025,
+  "cik": 2046523
+ },
+ "World Omni Auto Receivables Trust 2026-A": {
+  "lender": "World Omni",
+  "tier": "prime",
+  "vintage": 2026,
+  "cik": 2104367
+ },
+ "Santander Drive Auto Receivables Trust 2017-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2017,
+  "cik": 1696935
+ },
+ "Santander Drive Auto Receivables Trust 2018-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2018,
+  "cik": 1726794
+ },
+ "Santander Drive Auto Receivables Trust 2019-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2019,
+  "cik": 1765910
+ },
+ "Santander Drive Auto Receivables Trust 2020-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2020,
+  "cik": 1807634
+ },
+ "Santander Drive Auto Receivables Trust 2021-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2021,
+  "cik": 1839893
+ },
+ "Santander Drive Auto Receivables Trust 2022-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2022,
+  "cik": 1905242
+ },
+ "Santander Drive Auto Receivables Trust 2024-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2024,
+  "cik": 2004812
+ },
+ "Santander Drive Auto Receivables Trust 2025-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2025,
+  "cik": 2049903
+ },
+ "Santander Drive Auto Receivables Trust 2026-1": {
+  "lender": "Santander Drive",
+  "tier": "subprime",
+  "vintage": 2026,
+  "cik": 2105961
+ },
+ "CarMax Auto Owner Trust 2017-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2017,
+  "cik": 1693819
+ },
+ "CarMax Auto Owner Trust 2018-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2018,
+  "cik": 1725618
+ },
+ "CarMax Auto Owner Trust 2019-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2019,
+  "cik": 1762278
+ },
+ "CarMax Auto Owner Trust 2020-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2020,
+  "cik": 1796587
+ },
+ "CarMax Auto Owner Trust 2021-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2021,
+  "cik": 1836214
+ },
+ "CarMax Auto Owner Trust 2022-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2022,
+  "cik": 1899236
+ },
+ "CarMax Auto Owner Trust 2023-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2023,
+  "cik": 1959426
+ },
+ "CarMax Auto Owner Trust 2024-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2024,
+  "cik": 2003263
+ },
+ "CarMax Auto Owner Trust 2025-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2025,
+  "cik": 2049715
+ },
+ "CarMax Auto Owner Trust 2026-1": {
+  "lender": "CarMax",
+  "tier": "prime",
+  "vintage": 2026,
+  "cik": 2094950
+ },
+ "Drive Auto Receivables Trust 2017-1": {
+  "lender": "Drive",
+  "tier": "subprime",
+  "vintage": 2017,
+  "cik": 1708978
+ },
+ "Drive Auto Receivables Trust 2018-1": {
+  "lender": "Drive",
+  "tier": "subprime",
+  "vintage": 2018,
+  "cik": 1728847
+ },
+ "Drive Auto Receivables Trust 2019-1": {
+  "lender": "Drive",
+  "tier": "subprime",
+  "vintage": 2019,
+  "cik": 1763174
+ },
+ "Drive Auto Receivables Trust 2021-1": {
+  "lender": "Drive",
+  "tier": "subprime",
+  "vintage": 2021,
+  "cik": 1854012
+ },
+ "Drive Auto Receivables Trust 2024-1": {
+  "lender": "Drive",
+  "tier": "subprime",
+  "vintage": 2024,
+  "cik": 2009921
+ },
+ "Drive Auto Receivables Trust 2025-1": {
+  "lender": "Drive",
+  "tier": "subprime",
+  "vintage": 2025,
+  "cik": 2067387
+ }
+}

@@ -1,0 +1,7 @@
+setting,omega_runaway_from
+lender loop on (baseline),11.846923828125
+lender loop off,40.13671875
+repossessions 20% of auction units,7.537841796875
+buyers half as price-sensitive,6.890869140625
+dealers never withhold supply,8.87451171875
+lenders hold back repossessions (psi = 5),13.56201171875

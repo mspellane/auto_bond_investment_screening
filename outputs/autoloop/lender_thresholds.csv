@@ -1,0 +1,7 @@
+variant,theta1_threshold,beyond_it,cycle_years
+All channels on,1.435089111328125,runaway cycle,5.290733952914642
+Without the auction-demand channel,1.6265869140625,runaway cycle,4.882919272724416
+Without the volume channel,2.22930908203125,runaway cycle,5.161256935006131
+Without the credit-quality channel,3.94287109375,runaway cycle,7.134236072847614
+Price channel only,4.998779296875,runaway,
+"Lenders average losses over 24 months, not 6",2.374267578125,runaway cycle,6.9440332379520155

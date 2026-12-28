@@ -1,0 +1,39 @@
+{
+ "tiers": {
+  "prime": {
+   "entry_peak": 0.01322602496924032,
+   "seasoning_peak": 31,
+   "cure": 0.2405978020876225,
+   "default_rate": 0.052018698142862654,
+   "prepay": 0.023463098046180964,
+   "lgd0": 0.5278468779694666,
+   "repossessed_share_of_charge_offs": 0.6012738318003681,
+   "median_months_charge_off_to_proceeds": 1.0,
+   "share_proceeds_within_0_1_2_3_months": [
+    0.35236062950120034,
+    0.1907175246732462,
+    0.11202987463323553,
+    0.0712189917311283
+   ]
+  },
+  "subprime": {
+   "entry_peak": 0.053499223749191416,
+   "seasoning_peak": 22,
+   "cure": 0.24249730609031267,
+   "default_rate": 0.06941894865652512,
+   "prepay": 0.021866988025840202,
+   "lgd0": 0.4978624100529603,
+   "repossessed_share_of_charge_offs": 0.7085265285144509,
+   "median_months_charge_off_to_proceeds": 1.0,
+   "share_proceeds_within_0_1_2_3_months": [
+    0.3315095111474739,
+    0.23563100838617304,
+    0.12257107793004704,
+    0.06974841480875435
+   ]
+  }
+ },
+ "omega": 2.851308230281624,
+ "kappa": 0.282067210305369,
+ "severity_slope": -0.6477712517877402
+}

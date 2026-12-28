@@ -1,0 +1,41 @@
+{
+  "short_name": "EART 2026-5",
+  "lender": "exeter",
+  "record_group": "EART",
+  "asset_type": "Subprime auto ABS, new issue",
+  "sponsor": "Exeter Finance LLC (sponsor and servicer)",
+  "collateral": "Subprime retail auto loans: 39,539 loans, weighted average contract rate 20.76%, weighted average original term 76 months, weighted average credit bureau score 585; 19% on new vehicles",
+  "rating_agencies": "S&P / Moody's",
+  "ratings_at_issue": {
+    "A-1": "A-1+ / P-1",
+    "A-2": "AAA / Aaa",
+    "A-3": "AAA / Aaa",
+    "B": "AA / Aaa",
+    "C": "A / Aa3",
+    "D": "BBB / Baa3",
+    "E": "BB / NR",
+    "N": "NR / NR"
+  },
+  "not_offered": [
+    "E",
+    "N"
+  ],
+  "not_offered_note": "Classes E and N were placed privately under Rule 144A at the prices in the term sheet, alongside the public offering of Classes A to D.",
+  "sponsor_loss_assumption_pct": null,
+  "sponsor_residual_discount_pct": 18.0,
+  "predecessors": {},
+  "reference_new_issue": "EART 2026-5",
+  "reference_new_issue_name": "the transaction's own pricing term sheet",
+  "selection_note": "The pool leaves out the sponsor's strongest borrowers: loans whose borrowers had both a credit bureau score of 640 or more and a proprietary score of 240 or more were excluded. Seven of the sponsor's nine earlier transactions since 2025 were selected in the same way.",
+  "model_checks": [
+    "The payment waterfall reproduces all 1,620 figures in the prospectus tables of note balances, to the whole number printed, and all 36 weighted average lives.",
+    "The pricing convention reproduces the term-sheet prices of Classes A-2 to E to within 0.0001 from their term-sheet yields.",
+    "For 28 earlier transactions of the sponsor, the balance and lateness in a loan-level file match the sponsor's static pool tables exactly at a known month, which places each on its reported history.",
+    "The loan engine's monthly rates for this sponsor were measured on 4.0 million loan-months of three of its transactions."
+  ],
+  "compare_with": {
+    "key": "sdart_2026_1",
+    "name": "Santander Drive 2026-1",
+    "note": "a seasoned transaction of another subprime lender, reviewed separately"
+  }
+}

@@ -1,0 +1,55 @@
+{
+ "deal": "Exeter Automobile Receivables Trust 2026-5",
+ "scenarios": 3000,
+ "weights": {
+  "fades": 0.3333333333333333,
+  "persists": 0.3333333333333333,
+  "worsens": 0.3333333333333333
+ },
+ "net_loss_to_date_pct": 0.0,
+ "lifetime_net_loss_pct": {
+  "mean": 22.87576611365282,
+  "p05": 11.236883139251704,
+  "median": 21.798325793337874,
+  "p95": 35.96638303649215,
+  "p99": 41.811896195564856,
+  "max": 49.76429754701744
+ },
+ "deal_levels": {
+  "entry": 1.147349193157668,
+  "severity_added": -0.00891395173039611,
+  "prepay": 0.913945519195192,
+  "interest_on_late": 0.4825912018666418
+ },
+ "lender_response": {
+  "entry": 0.5227806184999227,
+  "exit": 0.8497852209886383,
+  "to_changes_from_today_only": true
+ },
+ "base_case_loss_pct": 22.75906823596023,
+ "largest_pool_loss_tested_pct": 51.20651278091714,
+ "new_issue": true,
+ "pool_mix": 1.0267950314614775,
+ "level_sd": 0.3785301719545179,
+ "record": {
+  "deals": 134,
+  "age_months": 0,
+  "first_year": 2012,
+  "last_year": 2023,
+  "lenders": 5,
+  "typical_error_log": 0.43249424600971637,
+  "median_log": -0.1343694531105446,
+  "share_lower_pct": 58.2089552238806,
+  "largest_multiple": 2.5143059479271836,
+  "largest_rate": 4.077857617738179,
+  "rate_p95": 2.085464537352486,
+  "highest_loss_engine_pct": 51.20651278091714,
+  "share_above_pct": {
+   "20": 32.08955223880597,
+   "40": 20.149253731343283,
+   "60": 8.955223880597014,
+   "80": 5.223880597014925,
+   "110": 2.2388059701492535
+  }
+ }
+}

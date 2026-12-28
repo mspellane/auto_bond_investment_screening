@@ -1,0 +1,121 @@
+class_of_rating,years,rating,outstanding,default_pct,paid_off_pct
+corporate issuers,1,AAA,4,0.0,0.0
+corporate issuers,1,AA+,14,0.0,0.0
+corporate issuers,1,AA,23,0.0,0.0
+corporate issuers,1,AA-,38,0.0,0.0
+corporate issuers,1,A+,86,0.0,0.0
+corporate issuers,1,A,159,0.0,0.0
+corporate issuers,1,A-,305,0.0,0.0
+corporate issuers,1,BBB+,457,0.0,0.0
+corporate issuers,1,BBB,481,0.0,0.0
+corporate issuers,1,BBB-,368,0.0,0.0
+corporate issuers,1,BB+,308,0.0,0.0
+corporate issuers,1,BB,321,0.0,0.0
+corporate issuers,1,BB-,350,0.29,0.0
+corporate issuers,1,B+,371,0.81,0.0
+corporate issuers,1,B,651,0.31,0.0
+corporate issuers,1,B-,511,2.94,0.0
+corporate issuers,1,CCC+,180,15.56,0.0
+corporate issuers,1,CCC,70,40.0,0.0
+corporate issuers,1,CCC-,19,63.16,0.0
+corporate issuers,1,CC,4,75.0,0.0
+corporate issuers,3,AAA,4,0.0,0.0
+corporate issuers,3,AA+,15,0.0,0.0
+corporate issuers,3,AA,23,0.0,0.0
+corporate issuers,3,AA-,38,0.0,0.0
+corporate issuers,3,A+,90,0.0,0.0
+corporate issuers,3,A,171,0.0,0.0
+corporate issuers,3,A-,295,0.0,0.0
+corporate issuers,3,BBB+,424,0.24,0.0
+corporate issuers,3,BBB,477,0.0,0.0
+corporate issuers,3,BBB-,377,0.8,0.0
+corporate issuers,3,BB+,308,0.0,0.0
+corporate issuers,3,BB,269,0.74,0.0
+corporate issuers,3,BB-,358,3.35,0.0
+corporate issuers,3,B+,373,2.41,0.0
+corporate issuers,3,B,704,4.83,0.0
+corporate issuers,3,B-,648,12.96,0.0
+corporate issuers,3,CCC+,217,32.72,0.0
+corporate issuers,3,CCC,58,68.97,0.0
+corporate issuers,3,CCC-,20,80.0,0.0
+corporate issuers,3,CC,6,83.33,0.0
+corporate issuers,10,AAA,12,0.0,0.0
+corporate issuers,10,AA+,5,0.0,0.0
+corporate issuers,10,AA,20,0.0,0.0
+corporate issuers,10,AA-,80,0.0,0.0
+corporate issuers,10,A+,87,0.0,0.0
+corporate issuers,10,A,162,0.0,0.0
+corporate issuers,10,A-,302,0.33,0.0
+corporate issuers,10,BBB+,345,0.58,0.0
+corporate issuers,10,BBB,479,0.84,0.0
+corporate issuers,10,BBB-,378,3.44,0.0
+corporate issuers,10,BB+,305,1.97,0.0
+corporate issuers,10,BB,322,4.35,0.0
+corporate issuers,10,BB-,357,7.28,0.0
+corporate issuers,10,B+,460,13.48,0.0
+corporate issuers,10,B,847,16.77,0.0
+corporate issuers,10,B-,343,31.49,0.0
+corporate issuers,10,CCC+,117,51.28,0.0
+corporate issuers,10,CCC,34,61.76,0.0
+corporate issuers,10,CCC-,21,42.86,0.0
+corporate issuers,10,CC,6,83.33,0.0
+other asset-backed securities,1,AAA,1928,0.0,34.23
+other asset-backed securities,1,AA+,409,0.0,14.67
+other asset-backed securities,1,AA,797,0.0,8.91
+other asset-backed securities,1,AA-,89,0.0,19.1
+other asset-backed securities,1,A+,142,0.0,13.38
+other asset-backed securities,1,A,715,0.0,9.93
+other asset-backed securities,1,A-,226,0.0,8.41
+other asset-backed securities,1,BBB+,198,0.0,9.09
+other asset-backed securities,1,BBB,377,0.0,6.63
+other asset-backed securities,1,BBB-,85,0.0,10.59
+other asset-backed securities,1,BB+,54,0.0,14.81
+other asset-backed securities,1,BB,173,0.0,12.72
+other asset-backed securities,1,BB-,110,0.0,13.64
+other asset-backed securities,1,B+,38,0.0,13.16
+other asset-backed securities,1,B,40,0.0,30.0
+other asset-backed securities,1,B-,49,0.0,18.37
+other asset-backed securities,1,CCC+,18,0.0,16.67
+other asset-backed securities,1,CCC,33,3.03,15.15
+other asset-backed securities,1,CCC-,20,0.0,5.0
+other asset-backed securities,1,CC,75,6.67,1.33
+other asset-backed securities,3,AAA,1676,0.0,71.24
+other asset-backed securities,3,AA+,443,0.0,41.31
+other asset-backed securities,3,AA,710,0.0,42.68
+other asset-backed securities,3,AA-,84,0.0,61.9
+other asset-backed securities,3,A+,133,0.0,60.9
+other asset-backed securities,3,A,737,0.0,38.94
+other asset-backed securities,3,A-,255,0.0,28.63
+other asset-backed securities,3,BBB+,197,0.0,38.07
+other asset-backed securities,3,BBB,321,0.0,28.97
+other asset-backed securities,3,BBB-,118,0.0,38.14
+other asset-backed securities,3,BB+,72,0.0,52.78
+other asset-backed securities,3,BB,85,0.0,42.35
+other asset-backed securities,3,BB-,145,0.0,51.03
+other asset-backed securities,3,B+,46,0.0,58.7
+other asset-backed securities,3,B,69,5.8,53.62
+other asset-backed securities,3,B-,61,0.0,55.74
+other asset-backed securities,3,CCC+,29,0.0,58.62
+other asset-backed securities,3,CCC,43,13.95,39.53
+other asset-backed securities,3,CCC-,50,6.0,30.0
+other asset-backed securities,3,CC,78,21.79,1.28
+other asset-backed securities,10,AAA,1550,0.0,96.71
+other asset-backed securities,10,AA+,562,1.6,70.64
+other asset-backed securities,10,AA,624,0.0,83.01
+other asset-backed securities,10,AA-,120,0.0,96.67
+other asset-backed securities,10,A+,321,0.0,90.65
+other asset-backed securities,10,A,579,0.0,92.23
+other asset-backed securities,10,A-,111,0.0,72.97
+other asset-backed securities,10,BBB+,343,0.29,81.05
+other asset-backed securities,10,BBB,366,0.0,89.07
+other asset-backed securities,10,BBB-,65,1.54,81.54
+other asset-backed securities,10,BB+,50,0.0,96.0
+other asset-backed securities,10,BB,104,0.0,93.27
+other asset-backed securities,10,BB-,41,14.63,78.05
+other asset-backed securities,10,B+,35,2.86,91.43
+other asset-backed securities,10,B,49,0.0,93.88
+other asset-backed securities,10,B-,75,2.67,68.0
+other asset-backed securities,10,CCC+,36,2.78,72.22
+other asset-backed securities,10,CCC,51,3.92,49.02
+other asset-backed securities,10,CCC-,49,10.2,32.65
+other asset-backed securities,10,CC,90,43.33,11.11

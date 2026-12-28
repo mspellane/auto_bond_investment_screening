@@ -1,0 +1,127 @@
+{
+ "payment_burden_elasticity": 0.26724236621674813,
+ "loan_to_value_elasticity": 0.7416993799687897,
+ "severity_per_log_ltv": 0.2965977547364813,
+ "exit_log_change_from_2022": -0.11119776199525648,
+ "price_per_log_supply": -0.20152418365911393,
+ "price_per_log_supply_range": [
+  -0.1291220685280934,
+  -0.26017532791026743
+ ],
+ "repossession_share_of_auction_units": 0.14,
+ "repossession_share_range": [
+  0.1,
+  0.18
+ ],
+ "recovery_per_price_gap": {
+  "coefficient": 0.9207192181045921,
+  "std_error": 0.18065648486336472,
+  "model_form": 1.0
+ },
+ "recovery_per_price_gap_at_origination": {
+  "coefficient": -0.7562680026715201,
+  "std_error": 0.13010639441870983,
+  "model_form": -0.8233446140091687
+ },
+ "origination_pass_through": {
+  "loan_amount": {
+   "price_gap": 0.5109273161756311,
+   "price_gap_se": 0.03629174064036605,
+   "standards": -0.7029398011194253,
+   "standards_se": 0.07215447034234068
+  },
+  "vehicle_value": {
+   "price_gap": 0.7052417040033219,
+   "price_gap_se": 0.04698347140019323,
+   "standards": -0.6912310622079868,
+   "standards_se": 0.0900917809426126
+  },
+  "loan_to_value": {
+   "price_gap": -0.17665538599083133,
+   "price_gap_se": 0.021146239224332626,
+   "standards": -0.018297455276639563,
+   "standards_se": 0.03329370011327777
+  },
+  "payment_to_income": {
+   "price_gap": 0.379481042526483,
+   "price_gap_se": 0.03750339547832795,
+   "standards": 0.01586820276778155,
+   "standards_se": 0.0674965579550889
+  }
+ },
+ "origination_pass_through_by_issuer": {
+  "CarMax": {
+   "quarters": 28,
+   "first": "2016Q3",
+   "last": "2023Q2",
+   "controls": [
+    "trend"
+   ],
+   "loan_amount": {
+    "price_gap": 0.4393563066622845,
+    "price_gap_se": 0.03754227387341603,
+    "standards": -0.7968378273061526,
+    "standards_se": 0.07887274885549929,
+    "r_squared": 0.9347589217049501
+   },
+   "vehicle_value": {
+    "price_gap": 0.666663098259343,
+    "price_gap_se": 0.051113991154566024,
+    "standards": -0.7612927784434049,
+    "standards_se": 0.10121520456420591,
+    "r_squared": 0.9644477239915722
+   },
+   "loan_to_value": {
+    "price_gap": -0.20390500746044252,
+    "price_gap_se": 0.025284411967878333,
+    "standards": -0.04477234537898774,
+    "standards_se": 0.04009614602388528,
+    "r_squared": 0.9633611099518562
+   },
+   "payment_to_income": {
+    "price_gap": 0.40887162170749664,
+    "price_gap_se": 0.04207390351907783,
+    "standards": 0.04939433521494246,
+    "standards_se": 0.0811925537668872,
+    "r_squared": 0.9280715447582992
+   }
+  },
+  "Santander Drive": {
+   "quarters": 37,
+   "first": "2016Q4",
+   "last": "2025Q4",
+   "controls": [
+    "trend",
+    "share_new"
+   ],
+   "loan_amount": {
+    "price_gap": 0.7825093662215655,
+    "price_gap_se": 0.09991612551777211,
+    "standards": -0.3466360599754253,
+    "standards_se": 0.17351596984875836,
+    "r_squared": 0.7897749506575296
+   },
+   "vehicle_value": {
+    "price_gap": 0.8516313791958986,
+    "price_gap_se": 0.11456787903502678,
+    "standards": -0.4253761489640549,
+    "standards_se": 0.19767044273343537,
+    "r_squared": 0.7902771272759954
+   },
+   "loan_to_value": {
+    "price_gap": -0.07325446832859464,
+    "price_gap_se": 0.03277487833016806,
+    "standards": 0.08216368084015248,
+    "standards_se": 0.048295850564572626,
+    "r_squared": 0.4759453754859253
+   },
+   "payment_to_income": {
+    "price_gap": 0.2679560856998147,
+    "price_gap_se": 0.08272672820970751,
+    "standards": -0.11134944921201269,
+    "standards_se": 0.0990348972909121,
+    "r_squared": 0.7041164376118549
+   }
+  }
+ }
+}

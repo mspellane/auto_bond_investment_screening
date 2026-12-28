@@ -1,0 +1,25 @@
+{
+  "short_name": "SDART 2026-1",
+  "record_group": "SDART",
+  "asset_type": "Subprime auto ABS",
+  "sponsor": "Santander Consumer USA Inc. (sponsor, originator and servicer)",
+  "collateral": "Subprime retail auto loans: 86,349 loans, weighted average contract rate 18.25%, weighted average original term 71 months, weighted average credit score 604",
+  "rating_agencies": "Moody's / Fitch",
+  "ratings_at_issue": {"A-2": "Aaa / AAA", "A-3": "Aaa / AAA", "B": "Aaa / AA", "C": "Aa2 / A", "D": "Baa2 / BBB", "E": "NR / BB"},
+  "not_offered": ["E"],
+  "not_offered_note": "Class E was not offered publicly. The prospectus anticipated that it would be privately placed or retained by the depositor or an affiliate.",
+  "sponsor_loss_assumption_pct": 16.0,
+  "sponsor_residual_discount_pct": 18.0,
+  "predecessors": {"2022-1": "sdart_2022_1", "2024-1": "sdart_2024_1", "2025-1": "sdart_2025_1"},
+  "predecessor_note": "The 2022-1 transaction was redeemed in October 2025 with every class repaid in full and a net loss of 10.1% of its original pool, against 18.0% assumed by the sponsor at issue.",
+  "reference_new_issue": "EART 2026-5",
+  "reference_new_issue_name": "Exeter Automobile Receivables Trust 2026-5",
+  "largest_loss_tested_note": "the largest loss tested",
+  "model_checks": [
+    "The payment waterfall reproduces all 1,980 figures in the prospectus tables of note balances and all 42 weighted average lives.",
+    "Replaying the ten monthly servicer reports reproduces 190 reported figures to within $0.02.",
+    "The pricing convention reproduces the term-sheet price of every class sold, to four decimal places, from its term-sheet yield.",
+    "Projected from each transaction's cut-off date, cumulative net loss at the latest report was 0.93 to 1.06 times the actual figure on four transactions of this lender.",
+    "Projected from part-way through a transaction's life, the typical error on losses still to come was 17%."
+  ]
+}
